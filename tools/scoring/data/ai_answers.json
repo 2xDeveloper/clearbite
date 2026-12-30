@@ -1,0 +1,870 @@
+[
+ {
+  "name": "3 strips of crispy bacon",
+  "result": {
+   "isFood": true,
+   "title": "Crispy bacon strips",
+   "items": [
+    {
+     "name": "Crispy bacon",
+     "portion": "3 strips"
+    }
+   ],
+   "confidence": "high",
+   "amounts": {
+    "isDrink": false,
+    "netCarbsGrams": 0,
+    "glycemicIndex": 0,
+    "sugarGrams": 0,
+    "addedSugarGrams": 0,
+    "fiberGrams": 0,
+    "saturatedFatGrams": 4,
+    "deepFried": false,
+    "milkMl": 0,
+    "skimMilk": false,
+    "cheeseGrams": 0,
+    "yogurtGrams": 0,
+    "iceCreamGrams": 0,
+    "otherDairyGrams": 0,
+    "wheyGrams": 0,
+    "chocolateGrams": 0,
+    "alcoholDrinks": 0,
+    "oilyFishGrams": 0,
+    "produceGrams": 0,
+    "ultraProcessed": true
+   },
+   "summary": "Bacon is processed meat and has some saturated fat, but these alone are not strong established acne triggers. Grease by itself doesn't make it a poor skin pick.",
+   "tip": "If you want a more balanced meal, add fruit or vegetables alongside it.",
+   "swaps": [
+    "Turkey bacon",
+    "Eggs with whole-grain toast",
+    "Avocado toast"
+   ],
+   "components": {
+    "isDrink": false,
+    "dairy": 0,
+    "skimMilk": false,
+    "whey": 0,
+    "sugarGrams": 0,
+    "addedSugar": false,
+    "refinedCarbs": 0,
+    "fried": 0,
+    "saturatedFat": 1,
+    "chocolate": 0,
+    "alcohol": 0,
+    "omega3": 0,
+    "fiber": 0,
+    "vegetables": 0,
+    "ultraProcessed": 1
+   }
+  }
+ },
+ {
+  "name": "A 12 oz can of Coca-Cola",
+  "result": {
+   "isFood": true,
+   "title": "Coca-Cola can",
+   "items": [
+    {
+     "name": "Coca-Cola",
+     "portion": "12 oz can"
+    }
+   ],
+   "confidence": "high",
+   "amounts": {
+    "isDrink": true,
+    "netCarbsGrams": 39,
+    "glycemicIndex": 63,
+    "sugarGrams": 39,
+    "addedSugarGrams": 39,
+    "fiberGrams": 0,
+    "saturatedFatGrams": 0,
+    "deepFried": false,
+    "milkMl": 0,
+    "skimMilk": false,
+    "cheeseGrams": 0,
+    "yogurtGrams": 0,
+    "iceCreamGrams": 0,
+    "otherDairyGrams": 0,
+    "wheyGrams": 0,
+    "chocolateGrams": 0,
+    "alcoholDrinks": 0,
+    "oilyFishGrams": 0,
+    "produceGrams": 0,
+    "ultraProcessed": true
+   },
+   "summary": "This soda has a lot of added sugar, which can matter for acne, and sugary drinks are absorbed quickly. It\u2019s fine to enjoy sometimes; it\u2019s not the only factor in breakouts.",
+   "tip": "For a similar fizzy drink with less sugar, try sparkling water with a splash of juice.",
+   "swaps": [
+    "Diet cola",
+    "Sparkling water with lime",
+    "Unsweetened iced tea"
+   ],
+   "components": {
+    "isDrink": true,
+    "dairy": 0,
+    "skimMilk": false,
+    "whey": 0,
+    "sugarGrams": 39,
+    "addedSugar": true,
+    "refinedCarbs": 0,
+    "fried": 0,
+    "saturatedFat": 0,
+    "chocolate": 0,
+    "alcohol": 0,
+    "omega3": 0,
+    "fiber": 0,
+    "vegetables": 0,
+    "ultraProcessed": 1
+   }
+  }
+ },
+ {
+  "name": "2 slices of pepperoni pizza",
+  "result": {
+   "isFood": true,
+   "title": "Pepperoni pizza",
+   "items": [
+    {
+     "name": "Pepperoni pizza",
+     "portion": "2 slices"
+    }
+   ],
+   "confidence": "medium",
+   "amounts": {
+    "isDrink": false,
+    "netCarbsGrams": 68,
+    "glycemicIndex": 60,
+    "sugarGrams": 8,
+    "addedSugarGrams": 4,
+    "fiberGrams": 4,
+    "saturatedFatGrams": 14,
+    "deepFried": false,
+    "milkMl": 0,
+    "skimMilk": false,
+    "cheeseGrams": 70,
+    "yogurtGrams": 0,
+    "iceCreamGrams": 0,
+    "otherDairyGrams": 0,
+    "wheyGrams": 0,
+    "chocolateGrams": 0,
+    "alcoholDrinks": 0,
+    "oilyFishGrams": 0,
+    "produceGrams": 20,
+    "ultraProcessed": true
+   },
+   "summary": "Two slices bring a fairly high refined-carb load and cheese, while the dairy link to acne is weaker for cheese than for milk. One meal alone is unlikely to determine your skin.",
+   "tip": "Pair it with a side salad or vegetables for more fiber and produce.",
+   "swaps": [
+    "Whole-wheat crust pizza",
+    "Veggie-topped pizza",
+    "One slice with a side salad"
+   ],
+   "components": {
+    "isDrink": false,
+    "dairy": 2,
+    "skimMilk": false,
+    "whey": 0,
+    "sugarGrams": 8,
+    "addedSugar": true,
+    "refinedCarbs": 3,
+    "fried": 0,
+    "saturatedFat": 3,
+    "chocolate": 0,
+    "alcohol": 0,
+    "omega3": 0,
+    "fiber": 2,
+    "vegetables": 0,
+    "ultraProcessed": 1
+   }
+  }
+ },
+ {
+  "name": "Grilled chicken breast with a cup of white rice and broccoli",
+  "result": {
+   "isFood": true,
+   "title": "Chicken rice and broccoli",
+   "items": [
+    {
+     "name": "Grilled chicken breast",
+     "portion": "about 150 g"
+    },
+    {
+     "name": "White rice",
+     "portion": "1 cup cooked"
+    },
+    {
+     "name": "Broccoli",
+     "portion": "about 1 cup"
+    }
+   ],
+   "confidence": "medium",
+   "amounts": {
+    "isDrink": false,
+    "netCarbsGrams": 50,
+    "glycemicIndex": 73,
+    "sugarGrams": 3,
+    "addedSugarGrams": 0,
+    "fiberGrams": 6,
+    "saturatedFatGrams": 1,
+    "deepFried": false,
+    "milkMl": 0,
+    "skimMilk": false,
+    "cheeseGrams": 0,
+    "yogurtGrams": 0,
+    "iceCreamGrams": 0,
+    "otherDairyGrams": 0,
+    "wheyGrams": 0,
+    "chocolateGrams": 0,
+    "alcoholDrinks": 0,
+    "oilyFishGrams": 0,
+    "produceGrams": 150,
+    "ultraProcessed": false
+   },
+   "summary": "Chicken and broccoli make this a solid, low-added-sugar meal with some fiber. White rice is higher-glycemic, but the meal also includes protein and vegetables.",
+   "tip": "For a lower-glycemic option next time, try brown rice or add more broccoli alongside the white rice.",
+   "swaps": [
+    "Brown rice",
+    "Quinoa",
+    "Extra broccoli"
+   ],
+   "components": {
+    "isDrink": false,
+    "dairy": 0,
+    "skimMilk": false,
+    "whey": 0,
+    "sugarGrams": 3,
+    "addedSugar": false,
+    "refinedCarbs": 3,
+    "fried": 0,
+    "saturatedFat": 0,
+    "chocolate": 0,
+    "alcohol": 0,
+    "omega3": 0,
+    "fiber": 2,
+    "vegetables": 2,
+    "ultraProcessed": 0
+   }
+  }
+ },
+ {
+  "name": "A cheeseburger and medium fries",
+  "result": {
+   "isFood": true,
+   "title": "Cheeseburger and fries",
+   "items": [
+    {
+     "name": "Cheeseburger",
+     "portion": "1 burger"
+    },
+    {
+     "name": "French fries",
+     "portion": "1 medium serving"
+    }
+   ],
+   "confidence": "medium",
+   "amounts": {
+    "isDrink": false,
+    "netCarbsGrams": 76,
+    "glycemicIndex": 63,
+    "sugarGrams": 8,
+    "addedSugarGrams": 5,
+    "fiberGrams": 5,
+    "saturatedFatGrams": 12,
+    "deepFried": true,
+    "milkMl": 0,
+    "skimMilk": false,
+    "cheeseGrams": 20,
+    "yogurtGrams": 0,
+    "iceCreamGrams": 0,
+    "otherDairyGrams": 0,
+    "wheyGrams": 0,
+    "chocolateGrams": 0,
+    "alcoholDrinks": 0,
+    "oilyFishGrams": 0,
+    "produceGrams": 20,
+    "ultraProcessed": true
+   },
+   "summary": "The fries and burger bun provide a fairly large amount of refined carbs, and the cheese adds some dairy. Greasy food alone is not a strong acne link, but this meal is not especially low-glycemic.",
+   "tip": "If you want to balance it out, add a side of vegetables or choose a smaller fries portion next time.",
+   "swaps": [
+    "Side salad instead of fries",
+    "Whole-grain bun",
+    "Grilled chicken sandwich"
+   ],
+   "components": {
+    "isDrink": false,
+    "dairy": 1,
+    "skimMilk": false,
+    "whey": 0,
+    "sugarGrams": 8,
+    "addedSugar": true,
+    "refinedCarbs": 3,
+    "fried": 2,
+    "saturatedFat": 2,
+    "chocolate": 0,
+    "alcohol": 0,
+    "omega3": 0,
+    "fiber": 2,
+    "vegetables": 0,
+    "ultraProcessed": 1
+   }
+  }
+ },
+ {
+  "name": "Whey protein shake: 1 scoop mixed with water",
+  "result": {
+   "isFood": true,
+   "title": "Whey protein shake",
+   "items": [
+    {
+     "name": "Whey protein powder",
+     "portion": "1 scoop mixed with water"
+    }
+   ],
+   "confidence": "medium",
+   "amounts": {
+    "isDrink": true,
+    "netCarbsGrams": 3,
+    "glycemicIndex": 30,
+    "sugarGrams": 2,
+    "addedSugarGrams": 0,
+    "fiberGrams": 0,
+    "saturatedFatGrams": 1,
+    "deepFried": false,
+    "milkMl": 0,
+    "skimMilk": false,
+    "cheeseGrams": 0,
+    "yogurtGrams": 0,
+    "iceCreamGrams": 0,
+    "otherDairyGrams": 0,
+    "wheyGrams": 24,
+    "chocolateGrams": 0,
+    "alcoholDrinks": 0,
+    "oilyFishGrams": 0,
+    "produceGrams": 0,
+    "ultraProcessed": false
+   },
+   "summary": "One scoop typically provides about 24 g of whey protein. Whey supplements have a stronger link with acne than most foods, though they don\u2019t cause breakouts for everyone.",
+   "tip": "If you notice a pattern, try a non-whey protein powder and see whether your skin responds differently.",
+   "swaps": [
+    "Pea protein shake",
+    "Soy protein shake"
+   ],
+   "components": {
+    "isDrink": true,
+    "dairy": 0,
+    "skimMilk": false,
+    "whey": 3,
+    "sugarGrams": 2,
+    "addedSugar": false,
+    "refinedCarbs": 0,
+    "fried": 0,
+    "saturatedFat": 0,
+    "chocolate": 0,
+    "alcohol": 0,
+    "omega3": 0,
+    "fiber": 0,
+    "vegetables": 0,
+    "ultraProcessed": 0
+   }
+  }
+ },
+ {
+  "name": "A glazed donut",
+  "result": {
+   "isFood": true,
+   "title": "Glazed donut",
+   "items": [
+    {
+     "name": "Glazed donut",
+     "portion": "1 medium donut"
+    }
+   ],
+   "confidence": "medium",
+   "amounts": {
+    "isDrink": false,
+    "netCarbsGrams": 28,
+    "glycemicIndex": 75,
+    "sugarGrams": 12,
+    "addedSugarGrams": 10,
+    "fiberGrams": 1,
+    "saturatedFatGrams": 4,
+    "deepFried": true,
+    "milkMl": 0,
+    "skimMilk": false,
+    "cheeseGrams": 0,
+    "yogurtGrams": 0,
+    "iceCreamGrams": 0,
+    "otherDairyGrams": 0,
+    "wheyGrams": 0,
+    "chocolateGrams": 0,
+    "alcoholDrinks": 0,
+    "oilyFishGrams": 0,
+    "produceGrams": 0,
+    "ultraProcessed": true
+   },
+   "summary": "A glazed donut is deep-fried and refined-carb-rich, with added sugar that can raise blood sugar quickly. Having one now and then is different from eating high-sugar foods often.",
+   "tip": "Pair it with a filling, lower-glycemic food such as eggs or nuts to make this snack more balanced.",
+   "swaps": [
+    "Cinnamon oat muffin",
+    "Whole-grain toast with jam"
+   ],
+   "components": {
+    "isDrink": false,
+    "dairy": 0,
+    "skimMilk": false,
+    "whey": 0,
+    "sugarGrams": 12,
+    "addedSugar": true,
+    "refinedCarbs": 1,
+    "fried": 2,
+    "saturatedFat": 1,
+    "chocolate": 0,
+    "alcohol": 0,
+    "omega3": 0,
+    "fiber": 0,
+    "vegetables": 0,
+    "ultraProcessed": 1
+   }
+  }
+ },
+ {
+  "name": "A banana",
+  "result": {
+   "isFood": true,
+   "title": "Medium banana",
+   "items": [
+    {
+     "name": "Banana",
+     "portion": "1 medium"
+    }
+   ],
+   "confidence": "medium",
+   "amounts": {
+    "isDrink": false,
+    "netCarbsGrams": 24,
+    "glycemicIndex": 51,
+    "sugarGrams": 14,
+    "addedSugarGrams": 0,
+    "fiberGrams": 3,
+    "saturatedFatGrams": 0,
+    "deepFried": false,
+    "milkMl": 0,
+    "skimMilk": false,
+    "cheeseGrams": 0,
+    "yogurtGrams": 0,
+    "iceCreamGrams": 0,
+    "otherDairyGrams": 0,
+    "wheyGrams": 0,
+    "chocolateGrams": 0,
+    "alcoholDrinks": 0,
+    "oilyFishGrams": 0,
+    "produceGrams": 118,
+    "ultraProcessed": false
+   },
+   "summary": "A banana is a good pick: its sugars are naturally occurring, and it provides fiber and fruit without added sugar.",
+   "tip": "Enjoy it whole; the fiber makes it a more filling choice than juice.",
+   "swaps": [],
+   "components": {
+    "isDrink": false,
+    "dairy": 0,
+    "skimMilk": false,
+    "whey": 0,
+    "sugarGrams": 14,
+    "addedSugar": false,
+    "refinedCarbs": 0,
+    "fried": 0,
+    "saturatedFat": 0,
+    "chocolate": 0,
+    "alcohol": 0,
+    "omega3": 0,
+    "fiber": 1,
+    "vegetables": 2,
+    "ultraProcessed": 0
+   }
+  }
+ },
+ {
+  "name": "Plain Greek yogurt, 1 cup",
+  "result": {
+   "isFood": true,
+   "title": "Plain Greek yogurt",
+   "items": [
+    {
+     "name": "Plain Greek yogurt",
+     "portion": "1 cup (about 245 g)"
+    }
+   ],
+   "confidence": "high",
+   "amounts": {
+    "isDrink": false,
+    "netCarbsGrams": 9,
+    "glycemicIndex": 35,
+    "sugarGrams": 9,
+    "addedSugarGrams": 0,
+    "fiberGrams": 0,
+    "saturatedFatGrams": 3,
+    "deepFried": false,
+    "milkMl": 0,
+    "skimMilk": false,
+    "cheeseGrams": 0,
+    "yogurtGrams": 245,
+    "iceCreamGrams": 0,
+    "otherDairyGrams": 0,
+    "wheyGrams": 0,
+    "chocolateGrams": 0,
+    "alcoholDrinks": 0,
+    "oilyFishGrams": 0,
+    "produceGrams": 0,
+    "ultraProcessed": false
+   },
+   "summary": "Plain Greek yogurt has no added sugar and modest carbs. Dairy can be a mild acne trigger for some people, though yogurt is a weaker link than milk.",
+   "tip": "If you notice a pattern with dairy, try a plain unsweetened soy yogurt and compare.",
+   "swaps": [
+    "Plain unsweetened soy yogurt",
+    "Plain unsweetened almond yogurt"
+   ],
+   "components": {
+    "isDrink": false,
+    "dairy": 2,
+    "skimMilk": false,
+    "whey": 0,
+    "sugarGrams": 9,
+    "addedSugar": false,
+    "refinedCarbs": 0,
+    "fried": 0,
+    "saturatedFat": 1,
+    "chocolate": 0,
+    "alcohol": 0,
+    "omega3": 0,
+    "fiber": 0,
+    "vegetables": 0,
+    "ultraProcessed": 0
+   }
+  }
+ },
+ {
+  "name": "Bowl of Frosted Flakes with 2% milk",
+  "result": {
+   "isFood": true,
+   "title": "Frosted Flakes with milk",
+   "items": [
+    {
+     "name": "Frosted Flakes",
+     "portion": "1 bowl, about 1.5 cups"
+    },
+    {
+     "name": "2% milk",
+     "portion": "about 1 cup"
+    }
+   ],
+   "confidence": "medium",
+   "amounts": {
+    "isDrink": false,
+    "netCarbsGrams": 50,
+    "glycemicIndex": 75,
+    "sugarGrams": 23,
+    "addedSugarGrams": 15,
+    "fiberGrams": 1,
+    "saturatedFatGrams": 3,
+    "deepFried": false,
+    "milkMl": 240,
+    "skimMilk": true,
+    "cheeseGrams": 0,
+    "yogurtGrams": 0,
+    "iceCreamGrams": 0,
+    "otherDairyGrams": 0,
+    "wheyGrams": 0,
+    "chocolateGrams": 0,
+    "alcoholDrinks": 0,
+    "oilyFishGrams": 0,
+    "produceGrams": 0,
+    "ultraProcessed": true
+   },
+   "summary": "Frosted Flakes are refined and sugary, so they can raise blood sugar quickly. The 2% milk adds dairy, which may matter for acne for some people.",
+   "tip": "Try a lower-sugar whole-grain cereal with fruit if you want a more filling bowl.",
+   "swaps": [
+    "Unsweetened whole-grain flakes",
+    "Oatmeal with berries",
+    "Lower-sugar cereal with banana"
+   ],
+   "components": {
+    "isDrink": false,
+    "dairy": 3,
+    "skimMilk": true,
+    "whey": 0,
+    "sugarGrams": 23,
+    "addedSugar": true,
+    "refinedCarbs": 2,
+    "fried": 0,
+    "saturatedFat": 1,
+    "chocolate": 0,
+    "alcohol": 0,
+    "omega3": 0,
+    "fiber": 0,
+    "vegetables": 0,
+    "ultraProcessed": 1
+   }
+  }
+ },
+ {
+  "name": "Chipotle chicken burrito with rice, beans, cheese and sour cream",
+  "result": {
+   "isFood": true,
+   "title": "Chicken burrito",
+   "items": [
+    {
+     "name": "Flour tortilla",
+     "portion": "1 large tortilla"
+    },
+    {
+     "name": "Chicken",
+     "portion": "about 4 oz"
+    },
+    {
+     "name": "Rice",
+     "portion": "about 1 cup"
+    },
+    {
+     "name": "Beans",
+     "portion": "about 1/2 cup"
+    },
+    {
+     "name": "Cheese",
+     "portion": "about 1 oz"
+    },
+    {
+     "name": "Sour cream",
+     "portion": "about 2 tbsp"
+    }
+   ],
+   "confidence": "medium",
+   "amounts": {
+    "isDrink": false,
+    "netCarbsGrams": 77,
+    "glycemicIndex": 55,
+    "sugarGrams": 5,
+    "addedSugarGrams": 1,
+    "fiberGrams": 11,
+    "saturatedFatGrams": 12,
+    "deepFried": false,
+    "milkMl": 0,
+    "skimMilk": false,
+    "cheeseGrams": 28,
+    "yogurtGrams": 0,
+    "iceCreamGrams": 0,
+    "otherDairyGrams": 30,
+    "wheyGrams": 0,
+    "chocolateGrams": 0,
+    "alcoholDrinks": 0,
+    "oilyFishGrams": 0,
+    "produceGrams": 130,
+    "ultraProcessed": false
+   },
+   "summary": "The rice and large tortilla provide a substantial amount of carbs, while beans add fiber that can help balance the meal. Cheese and sour cream add dairy; dairy can be a skin trigger for some people, though one meal does not determine acne.",
+   "tip": "If you want to reduce dairy next time, ask for less cheese and sour cream or leave one out.",
+   "swaps": [
+    "Brown rice for white rice",
+    "Extra beans instead of some rice",
+    "Salsa and guacamole instead of sour cream"
+   ],
+   "components": {
+    "isDrink": false,
+    "dairy": 1,
+    "skimMilk": false,
+    "whey": 0,
+    "sugarGrams": 5,
+    "addedSugar": false,
+    "refinedCarbs": 3,
+    "fried": 0,
+    "saturatedFat": 2,
+    "chocolate": 0,
+    "alcohol": 0,
+    "omega3": 0,
+    "fiber": 3,
+    "vegetables": 2,
+    "ultraProcessed": 0
+   }
+  }
+ },
+ {
+  "name": "8 oz grilled steak with a baked potato and butter",
+  "result": {
+   "isFood": true,
+   "title": "Steak and baked potato",
+   "items": [
+    {
+     "name": "Grilled steak",
+     "portion": "8 oz"
+    },
+    {
+     "name": "Baked potato with butter",
+     "portion": "1 medium potato with about 1 tbsp butter"
+    }
+   ],
+   "confidence": "medium",
+   "amounts": {
+    "isDrink": false,
+    "netCarbsGrams": 35,
+    "glycemicIndex": 65,
+    "sugarGrams": 2,
+    "addedSugarGrams": 0,
+    "fiberGrams": 4,
+    "saturatedFatGrams": 14,
+    "deepFried": false,
+    "milkMl": 0,
+    "skimMilk": false,
+    "cheeseGrams": 0,
+    "yogurtGrams": 0,
+    "iceCreamGrams": 0,
+    "otherDairyGrams": 14,
+    "wheyGrams": 0,
+    "chocolateGrams": 0,
+    "alcoholDrinks": 0,
+    "oilyFishGrams": 0,
+    "produceGrams": 170,
+    "ultraProcessed": false
+   },
+   "summary": "The potato provides most of the carbs and has a relatively high glycemic index. Steak itself is not linked to acne; butter adds saturated fat, but that alone does not make this a poor skin pick.",
+   "tip": "Add a vegetable or keep the potato skin on for more fiber.",
+   "swaps": [],
+   "components": {
+    "isDrink": false,
+    "dairy": 0,
+    "skimMilk": false,
+    "whey": 0,
+    "sugarGrams": 2,
+    "addedSugar": false,
+    "refinedCarbs": 2,
+    "fried": 0,
+    "saturatedFat": 3,
+    "chocolate": 0,
+    "alcohol": 0,
+    "omega3": 0,
+    "fiber": 2,
+    "vegetables": 2,
+    "ultraProcessed": 0
+   }
+  }
+ },
+ {
+  "name": "A Snickers bar",
+  "result": {
+   "isFood": true,
+   "title": "Snickers bar",
+   "items": [
+    {
+     "name": "Snickers bar",
+     "portion": "1 standard bar (about 52 g)"
+    }
+   ],
+   "confidence": "medium",
+   "amounts": {
+    "isDrink": false,
+    "netCarbsGrams": 33,
+    "glycemicIndex": 45,
+    "sugarGrams": 27,
+    "addedSugarGrams": 26,
+    "fiberGrams": 1,
+    "saturatedFatGrams": 4.5,
+    "deepFried": false,
+    "milkMl": 0,
+    "skimMilk": false,
+    "cheeseGrams": 0,
+    "yogurtGrams": 0,
+    "iceCreamGrams": 0,
+    "otherDairyGrams": 8,
+    "wheyGrams": 0,
+    "chocolateGrams": 10,
+    "alcoholDrinks": 0,
+    "oilyFishGrams": 0,
+    "produceGrams": 0,
+    "ultraProcessed": true
+   },
+   "summary": "This candy bar has a substantial amount of added sugar, which can matter for acne, and some of its chocolate is milk-based. One bar is not likely to cause breakouts on its own.",
+   "tip": "Enjoy it as an occasional treat; pairing it with a filling meal may make it easier to keep the portion satisfying.",
+   "swaps": [
+    "Mini Snickers bar",
+    "Dark chocolate with peanuts",
+    "Apple with peanut butter"
+   ],
+   "components": {
+    "isDrink": false,
+    "dairy": 0,
+    "skimMilk": false,
+    "whey": 0,
+    "sugarGrams": 27,
+    "addedSugar": true,
+    "refinedCarbs": 0,
+    "fried": 0,
+    "saturatedFat": 1,
+    "chocolate": 1,
+    "alcohol": 0,
+    "omega3": 0,
+    "fiber": 0,
+    "vegetables": 0,
+    "ultraProcessed": 1
+   }
+  }
+ },
+ {
+  "name": "A bowl of vanilla ice cream, about 1 cup",
+  "result": {
+   "isFood": true,
+   "title": "Vanilla ice cream",
+   "items": [
+    {
+     "name": "Vanilla ice cream",
+     "portion": "About 1 cup"
+    }
+   ],
+   "confidence": "medium",
+   "amounts": {
+    "isDrink": false,
+    "netCarbsGrams": 32,
+    "glycemicIndex": 50,
+    "sugarGrams": 28,
+    "addedSugarGrams": 22,
+    "fiberGrams": 0,
+    "saturatedFatGrams": 10,
+    "deepFried": false,
+    "milkMl": 0,
+    "skimMilk": false,
+    "cheeseGrams": 0,
+    "yogurtGrams": 0,
+    "iceCreamGrams": 135,
+    "otherDairyGrams": 0,
+    "wheyGrams": 0,
+    "chocolateGrams": 0,
+    "alcoholDrinks": 0,
+    "oilyFishGrams": 0,
+    "produceGrams": 0,
+    "ultraProcessed": false
+   },
+   "summary": "This serving has added sugar and dairy, which are both linked with acne for some people. The dairy amount is captured as ice cream rather than liquid milk.",
+   "tip": "If you notice dairy seems to affect your skin, try a dairy-free vanilla option and see how it suits you.",
+   "swaps": [
+    "Dairy-free vanilla ice cream",
+    "Vanilla frozen yogurt"
+   ],
+   "components": {
+    "isDrink": false,
+    "dairy": 2,
+    "skimMilk": false,
+    "whey": 0,
+    "sugarGrams": 28,
+    "addedSugar": true,
+    "refinedCarbs": 0,
+    "fried": 0,
+    "saturatedFat": 2,
+    "chocolate": 0,
+    "alcohol": 0,
+    "omega3": 0,
+    "fiber": 0,
+    "vegetables": 0,
+    "ultraProcessed": 0
+   }
+  }
+ }
+]

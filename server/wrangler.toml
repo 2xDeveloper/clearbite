@@ -1,0 +1,43 @@
+name = "clearbite-ai"
+main = "src/index.js"
+compatibility_date = "2026-10-15"
+workers_dev = true
+preview_urls = false
+
+# console.warn and console.error reach the Cloudflare dashboard. Requests themselves are not logged.
+[observability.logs]
+enabled = true
+invocation_logs = false
+
+[vars]
+# Tried in order. Change these and deploy, no app update needed. Add prices for new models in src/index.js.
+# gpt-6-luna is OpenAI's cheapest current model (10 cents in, 50 cents out per million tokens, Nov 2026).
+PHOTO_MODELS = "gpt-6-luna,gpt-5-nano"
+TEXT_MODELS = "gpt-6-luna,gpt-5-nano"
+PROFILE_MODELS = "gpt-6-luna,gpt-5-nano"
+# Thinking time. "none" is fastest and cheapest. The quiz profile runs once per person, so it gets a little more.
+PHOTO_EFFORT = "none"
+TEXT_EFFORT = "none"
+PROFILE_EFFORT = "low"
+
+# Per device, per day.
+PHOTOS_PER_DAY = "40"
+TIPS_PER_DAY = "150"
+PROFILES_PER_DAY = "6"
+
+# Every AI call stops when a cap is hit. A photo costs about 0.05 cents, so $1 a day is about 2,000 photos.
+# To shut everything off: set MONTHLY_SPEND_CAP_USD to "0" and deploy.
+DAILY_SPEND_CAP_USD = "1.00"
+MONTHLY_SPEND_CAP_USD = "5.00"
+
+[[durable_objects.bindings]]
+name = "LEDGER"
+class_name = "Ledger"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Ledger"]
+
+# Secrets, set with `wrangler secret put`, never kept in this file:
+#   OPENAI_API_KEY        OpenAI's key
+#   CLEARBITE_APP_SECRET  signs device IDs, same value as appSecret in App/ServerConfig.swift
