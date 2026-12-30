@@ -1,5 +1,7 @@
 # ClearBite
 
+[![server tests](https://github.com/2xDeveloper/clearbite/actions/workflows/tests.yml/badge.svg)](https://github.com/2xDeveloper/clearbite/actions/workflows/tests.yml)
+
 An iPhone app for people with acne who want to see which foods may be linked to their breakouts. Scan a barcode or take a photo of a meal, and it gives a personal risk score with the reasons behind it.
 
 > **The score is educational. It is not medical advice.** It is an estimate, it has not been clinically tested, and it cannot tell anyone what causes their acne. For severe or painful acne, see a dermatologist.
